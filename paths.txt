@@ -1,0 +1,6 @@
+/projects/grid/ghub/ISMIP6/initMIP/AIS/output_Regrided_Processed/
+/projects/grid/ghub/ISMIP6/initMIP/GrIS/output_regridded/
+/projects/grid/ghub/ISMIP6/Projections/AIS/output/
+/projects/grid/ghub/ISMIP6/Projections/GrIS/output/
+/projects/grid/ghub/ISMIP6/Projections/Full_Cleaned_Projection_Data/GrIS/
+/projects/grid/ghub/ISMIP6/Projections/Full_Cleaned_Projection_Data/AIS/
